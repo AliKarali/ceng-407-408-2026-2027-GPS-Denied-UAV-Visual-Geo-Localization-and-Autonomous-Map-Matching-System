@@ -21,6 +21,7 @@ artifacts/
 outputs/
 runs/
 wandb/
+*.npz
 *.pt
 *.pth
 *.ckpt
